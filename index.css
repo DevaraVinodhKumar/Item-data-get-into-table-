@@ -1,0 +1,58 @@
+div{
+    display:flex;
+    margin:100px
+}
+form{
+    width:30%;
+    /*  border:1px solid black; */
+    padding:15px;
+    border-radius:5px;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+    
+}
+label{
+    font-size:20px;
+    margin:10px;
+    padding:5px;
+    font-family:'Times New Roman', Times, serif;
+}
+input[type="text"],input[type="number"],select{
+    width:90%;
+    font-size:20px;
+    padding:8px;
+    font-family:'Times New Roman', Times, serif;
+    border-radius:5px
+}
+input[type="submit"]{
+    font-size:20px;
+    text-align:center;
+    margin:10px;
+    padding:7px;
+    background-color:orange;
+    color:white;
+    border-radius:8px
+}
+table{
+    font-family:'Times New Roman', Times, serif;
+    width:60%;
+    border-collapse:collapse;
+    border:1px solid black;
+    /*padding:15px;*/
+    font-size:20px;
+    margin:0px 10px;
+    text-align:center
+    
+}
+table td,table th {
+    border:1px solid black;
+    padding:10px;
+    /* border-radius:8px */
+
+}
+table th{
+    padding-top:12px;
+    /*text-align:center;*/
+    background-color:yellow;
+    color:blue;
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+}
